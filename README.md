@@ -12,13 +12,13 @@ Currently, I'm expanding my expertise in **Cybersecurity and Cloud Security**, w
 
 ## 👨‍💻 About Me
 
-- 💼 IT Infrastructure & System Administration Professional.
-- 🔐 Currently learning Cybersecurity and Information Security.
-- ☁️ Building knowledge in Cloud Security Architecture.
-- 🌐 Interested in Network Security and Infrastructure Protection.
-- 🛡️ Exploring SIEM, XDR, EDR and Threat Detection.
-- 🔑 Learning Identity and Access Management (IAM).
-- 🎯 Focused on practical labs, real-world projects and continuous learning.
+I am an IT Infrastructure and System Administration professional with hands-on experience in managing enterprise IT infrastructure, network administration, endpoint security, cloud services, backup solutions, and IT operations.
+
+Currently, I am expanding my expertise into Cybersecurity and Cloud Security through structured professional certifications, practical labs, and hands-on projects.
+
+My technical interests include Network Security, Security Operations (SOC), SIEM, XDR, Vulnerability Management, Microsoft Azure, Cloud Security, and Infrastructure Automation.
+
+My long-term goal is to become a Cloud Security Architect and help organizations build secure, scalable, and resilient IT environments.
 
 ---
 
